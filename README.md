@@ -28,40 +28,11 @@ Get a Vue.js starter template with Claude Code rules that help AI write code lik
 
 Choose your approach wisely. Complex setup wastes time. Amateur tools compromise quality. Professional vibe coding templates give you both speed and reliability.
 
-<table>
-<tr>
-<td>
-
-### ❌ Without Vibe Code Kit
-**Chaos, wasted hours and money**
-
-❌ **Outdated practices**
-Options API, Vue 2 code, breaking reactivity, not using TypeScript, ...
-
-❌ **Chaotic development**
-AI coding tools without standards create messy code requiring rewrites
-
-❌ **Poor structure**
-Random file placement with no structure for AI development workflow
-
-</td>
-<td>
-
-### ✅ With Vibe Code Kit
-**Ready to code, ready to ship**
-
-✅ **Up to date**
-Frequently updated with distilled, curated and concise best practices. Reduce the token consumption
-
-✅ **Clear standards**
-Consistent patterns that make AI coding tools work perfectly together
-
-✅ **Clean structure**
-Clean modular structure that scales with your AI development workflow
-
-</td>
-</tr>
-</table>
+| ❌ **Without Vibe Code Kit**<br>Chaos, wasted hours and money | ✅ **With Vibe Code Kit**<br>Ready to code, ready to ship |
+|:---|:---|
+| ❌ **Outdated practices**<br>Options API, Vue 2 code, breaking reactivity, not using TypeScript, ... | ✅ **Up to date**<br>Frequently updated with distilled, curated and concise best practices. Reduce the token consumption |
+| ❌ **Chaotic development**<br>AI coding tools without standards create messy code requiring rewrites | ✅ **Clear standards**<br>Consistent patterns that make AI coding tools work perfectly together |
+| ❌ **Poor structure**<br>Random file placement with no structure for AI development workflow | ✅ **Clean structure**<br>Clean modular structure that scales with your AI development workflow |
 
 ## ✨ What's Included
 
